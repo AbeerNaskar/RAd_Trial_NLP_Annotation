@@ -1,0 +1,6 @@
+{"text": "Synthetic note 1 , phase2 . 17yo F. low mood for 3 months , anxious about exams . K10 = 28 . referred to psychologist .", "label": [[36, 44, "RISK_MH_DEPRESSION"], [49, 57, "TM_HISTORIC"], [60, 79, "RISK_MH_ANXIETY"], [82, 90, "SA_MH"], [93, 117, "MA_REFERRAL_MH"]]}
+{"text": "Synthetic note 2 , phase2 . Here for STI check . uses condoms . urine PCR sent . Review 2 weeks .", "label": [[37, 46, "RISK_SR_STI"], [49, 61, "DISCUSSION_SH"], [64, 78, "MA_LAB-PATH-IMAGING_STI"]]}
+{"text": "Synthetic note 3 , phase2 . Discussed alcohol , drinks most weekends . denies smoking . BMI 23 .", "label": [[48, 68, "RISK_SU_ALCOHOL"], [71, 85, "DISCUSSION_SU"], [88, 94, "SA_BMI"]]}
+{"text": "Synthetic note 4 , phase2 . Known ADHD , poor sleep . sleep hygiene advice given .", "label": [[34, 38, "RISK_NEURO_ADHD"], [41, 51, "RISK_NE_SLEEP"], [54, 80, "MA_PRIMARY-CARE"]]}
+{"text": "Synthetic note 5 , phase2 . Flu vaccine today . No other concerns .", "label": []}
+{"text": "Synthetic note 6 , phase2 . Trouble at home , not depressed . mental health care plan done .", "label": [[28, 43, "RISK_PS_HOME"], [46, 59, "DISCUSSION_MH"], [62, 90, "MA_CARE_MH"]]}
